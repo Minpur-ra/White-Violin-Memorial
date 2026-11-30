@@ -1,0 +1,27 @@
+
+
+body{
+    background-color: black;
+    background-image: url('img/WhatsApp\ Image\ 2026-11-16\ at\ 13.10.42\ 1\ \(1\).png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+}
+
+
+.frase{
+    margin-top: 80px;
+     margin-left: 140px;
+}
+
+.fundito{
+    background-color: #0b0b0b;
+    width: 1513px;
+    margin-top: -3px
+}
+
+.separador2{
+    width: 1513px;
+}
