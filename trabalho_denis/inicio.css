@@ -1,13 +1,5 @@
-
-
 body{
-    background-color: black;
-    background-image: url('img/WhatsApp\ Image\ 2026-11-16\ at\ 13.10.42\ 1\ \(1\).png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    min-height: 100vh;
+    background-color: #0b0b0b;
 }
 
 
@@ -16,12 +8,158 @@ body{
      margin-left: 140px;
 }
 
-.fundito{
-    background-color: #0b0b0b;
+.conteudo{
+
+    background-color: black;
+    background-image: url('img/WhatsApp\ Image\ 2026-11-16\ at\ 13.10.42\ 1\ \(1\).png');
+    background-size: cover;
+    background-position: center;
+    
+
+}
+
+.nos{
+    background-color: black;
+    background-image: url('img/Gemini_Generated_Image_53fmqa53fmqa53fm 1.png');
+    background-size: cover;
+    padding: 80px;
+    min-height: 600px;
+    height: 700px;
     width: 1513px;
-    margin-top: -3px
+    text-align: justify;
+    color: white;
+}
+
+.nos h1{
+    font-family: "Italianno", serif;
+    font-size: 100px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.nos p{
+    font-family: "Abhaya Libre", serif;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.ofrc{
+    background-color: black;
+    padding: 40px;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.ofrc p{
+    font-family: "Abhaya Libre", serif;
+    font-size: 30px;
+    color: #8E6E4F;
+    margin-bottom: 32px;
+    font-weight: 500;
+}
+.item{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 20px;
+}
+
+.bloco{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.separador3{
+    width: 2px;
+    height: 191px;
+    
+}
+
+.separador4{
+    width: 1513px;
+    margin-bottom: -5px;
+}
+
+.separador5{
+    width: 1513px;
+    margin-bottom: 12px;
 }
 
 .separador2{
     width: 1513px;
+    margin-bottom: -4px;
+}
+
+.fundo{
+    background-color: black;
+    background-image: url('img/Gemini_Generated_Image_53fmqa53fmqa53fm 1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.fundo h1{
+    font-family: "Italianno", serif;
+    font-size: 100px;
+    margin-bottom: 10px;
+    font-weight: 300;
+    color: white;
+    margin-left: 100px;
+}
+
+.pessoas{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    align-items:flex-start;
+    padding: 20px;
+}
+
+.pessoa img{
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+}
+
+.pessoa p{
+    margin-top: 45px;
+
+    font-family: "Abhaya Libre", serif;
+
+    color: rgba(255, 255, 255, 0.5);
+
+    font-size: 27px;
+
+    font-weight: 500;
+}
+
+.we{
+    width: 259px;
+    height: 259px;
+    object-fit: cover;
+    padding: 0;
+}
+
+
+.we img{
+    width: 259px;
+    height: 259px;
+    object-fit: cover;
+    margin-top: 20px;
+
+}
+
+.pessoa{
+    background-color: rgba(105, 105, 105, 0.6);
+    padding: 20px;
+    width: 350px;
+    height: 450px;
+    text-align:center;
 }

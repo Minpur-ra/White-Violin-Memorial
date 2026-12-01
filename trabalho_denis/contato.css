@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0b0b0b;
+  font-family: 'Abhaya Libre', serif;
+  color: hsla(30, 29%, 43%, 0.7);
+}
+
+main {
+  width: 90%;
+  margin: 40px auto;
+  background-image: url('img/Gemini_Generated_Image_53fmqa53fmqa53fm\ 1.png');
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ac753ee3;
+}
+
+main form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+main form input[type="text"],
+main form input[type="email"],
+main form textarea,
+main form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  background-color: #0b0b0b;
+  border: 2px solid #8E6E4F;
+  border-radius: 15px;
+  color: hsla(30, 29%, 43%, 0.7);
+  font-size: 36px;
+  font-family: 'Abhaya Libre', serif;
+  transition: border-color 0.3s ease;
+}
+
+main form input[type="text"]:focus,
+main form input[type="email"]:focus,
+main form textarea:focus,
+main form select:focus {
+  border-color: #8E6E4F;
+  outline: none;
+}
+
+main form input::placeholder,
+main form textarea::placeholder {
+  color: hsla(30, 29%, 43%, 0.7);
+
+  font-family: 'Abhaya Libre', serif;
+
+  opacity: 1;
+}
+
+main form button {
+  display: block;
+  margin: 0 auto;
+  width: 20%;
+  padding: 12px;
+  background-color: hsla(30, 29%, 43%, 0.2);
+  color: hsla(0, 0%, 100%, 0.7);
+  font-size: 40px;
+  border-color: #8E6E4F;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Italianno', serif;
+}
+
+main form button:hover {
+  background-color: #6c5238;
+}
+
+.botao {
+  text-align: center;
+  margin: 40px 0;
+}
