@@ -90,10 +90,6 @@
        Algumas histórias merecem ser lembradas para sempre.
     </p>
 
-    <div class="links">
-        <a href="/trabalho_denis/contato.html">Contato</a>
-    </div>
-
 </footer>
 </html>
 
