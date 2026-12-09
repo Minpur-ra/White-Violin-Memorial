@@ -4,6 +4,7 @@
 <h3> Trabalho Final - Programação III </h3>
 
 <p> Todos os alunos tiveram participação frequente no trabalho, em detalhes:
+  
 a) Ana Lygia: Planejou o site, fez o Figma e orientou os demais, seguindo seu papel como líder da equipe;
   
 b) Gabriel José: Fez toda a parte de programação pesada do site. Ficou com o papel de desenvolver o Banco de Dados juntamente com o PHP;
