@@ -1,0 +1,116 @@
+
+
+body {
+   background-color: #0b0b0b;
+}
+
+.carrossel {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 70px; /* espaço pras setas */
+}
+
+.slides {
+    position: relative;
+}
+
+.slide {
+    display: none;              /* esconde todos */
+    align-items: center;
+    gap: 48px;
+    animation: fade .5s ease;
+}
+
+.cont{
+  width: 100%;
+  margin: 40px auto;
+  background-image: url('img/Gemini_Generated_Image_53fmqa53fmqa53fm\ 1.png');
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ac753ee3;
+}
+.slide.ativo {
+    display: flex;              /* mostra só o ativo */
+}
+
+/* Imagem */
+.slide img {
+     width: 45%;
+    max-height: 420px;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid rgba(215, 161, 123, .3);
+}
+
+/* Texto */
+.explicacao {
+    flex: 1;
+}
+
+.explicacao h2 {
+    font-family: "Kapakana", cursive;
+    font-size: 46px;
+    font-weight: 400;
+    color: hsla(0, 0%, 100%, 0.8);
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.explicacao p {
+    font-family: "Abhaya Libre", serif;
+    color: hsla(0, 0%, 100%, 0.7);
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+/* Setas */
+.botao {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border: 1px solid rgba(215, 161, 123, .4);
+    border-radius: 100%;
+    color: #D7A17B;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all .3s ease;
+    z-index: 2;
+}
+
+.botao:hover {
+    background: #D7A17B;
+    color: #1a1410;
+}
+
+.anterior { left: 0; }
+.proximo { right: 0; }
+
+/* Animação */
+@keyframes fade {
+    from { opacity: 0; transform: translateX(12px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Celular: empilha */
+@media (max-width: 720px) {
+    .carrossel { padding: 0 8px; }
+
+    .slide.ativo {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .slide img { width: 100%; }
+
+    .botao {
+        top: auto;
+        bottom: -60px;
+        transform: none;
+    }
+    .anterior { left: calc(50% - 60px); }
+    .proximo { right: calc(50% - 60px); }
+}

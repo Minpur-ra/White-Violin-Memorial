@@ -1,54 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&family=Kapakana:wght@300..400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Cinzel:wght@400..900&family=Fredericka+the+Great&family=Irish+Grover&family=Italianno&family=Kapakana:wght@300..400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="memorial.css">
-    <link rel="stylesheet" href="geral.css">
-    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="/trabalho_denis/css/geral.css">
+    <link rel="stylesheet" href="/trabalho_denis/css/footer.css">
     <title>Memorial Hargreeves</title>
 </head>
+
 <body>
 
     <header>
         <div class="nav">
-            <img id="logo"
-                src="img/watermarked_img_17388037610903062384-removebg-preview 1.png"
-                alt="Logo">
-                <img class="separador"
-                src="img/Line 2.png"
-                alt="Separador">
+            <img id="logo" src="img/watermarked_img_17388037610903062384-removebg-preview 1.png" alt="Logo">
+            <img class="separador" src="img/Line 2.png" alt="Separador">
 
-                
-            <a  href="inicio.html">Início</a>
+
+            <a href="inicio.html">Início</a>
             <a class="onde" href="memorial.html">Memorial Hargreeves</a>
-            <a  href="vela.html">Acenda uma Vela</a>
-            <a  href="contato.html">Contato</a>
-       </div>
+            <a href="/trabalho_denis/homenagens">Acenda uma Vela</a>
+            <a href="contato.html">Contato</a>
+        </div>
     </header>
 
-    </body>
+    <section class="carrossel">
 
-    <footer>
+        <button class="botao anterior" onclick="mudarSlide(-1)">&#10094;</button>
 
-    <h3>  © 2026 White Violin Memorial - Todos os direitos reservados </h3>
+        <div class="slides">
+
+            <div class="slide ativo cont">
+                <img src="img/image 10.png" alt="Imagem 1">
+                <div class="explicacao">
+                    <h2>Ben Hargreeves</h2>
+                    <p>Mesmo após sua partida, Ben nunca deixou de estar presente. Gentil e leal, provou que algumas
+                        pessoas jamais vão embora de verdade.</p>
+                </div>
+            </div>
+
+            <div class="slide cont">
+                <img src="img/image 11.png" alt="Imagem 1">
+                <div class="explicacao">
+                    <h2> Sir Reginald Hargreeves</h2>
+                    <p>Um grande visionário, mas definitivamente não o pai do ano. Apesar de seus métodos questionáveis,
+                        seu legado permanece — para o bem ou para o mal.</p>
+                </div>
+
+            </div>
+
+            <div class="slide cont">
+                <img src="img/image 12.png" alt="Imagem 1">
+                <div class="explicacao">
+                    <h2>Grace Hargreeves</h2>
+                    <p>O coração da Academia. Sempre gentil e acolhedora, foi a figura materna que aqueles sete irmãos
+                        precisavam.</p>
+                </div>
+            </div>
+
+            <div class="slide cont">
+                <img src="img/image 13.png" alt="Imagem 1">
+                <div class="explicacao">
+                    <h2>Pogo</h2>
+                    <p>Inteligente, leal e sensato. Em meio ao caos dos Hargreeves, era provavelmente o único que
+                        realmente tinha juízo.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button class="botao proximo" onclick="mudarSlide(1)">&#10095;</button>
+
+    </section>
+
+
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+let atual = 0;
+
+function mudarSlide(direcao) {
+    slides[atual].classList.remove('ativo');
+    atual = (atual + direcao + slides.length) % slides.length;
+    slides[atual].classList.add('ativo');
+}
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') mudarSlide(1);
+    if (e.key === 'ArrowLeft')  mudarSlide(-1);
+});
+    </script>
+</body>
+
+<footer>
+
+    <h3> © 2026 White Violin Memorial - Todos os direitos reservados </h3>
 
     <p>
-       Algumas histórias merecem ser lembradas para sempre.
+        Algumas histórias merecem ser lembradas para sempre.
     </p>
 
     <div class="links">
         <a href="contato.html">Contato</a>
-        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="/trabalho_denis/logout">Sair</a>
     </div>
 
 </footer>
