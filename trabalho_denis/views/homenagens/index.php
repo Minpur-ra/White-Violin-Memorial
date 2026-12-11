@@ -82,6 +82,7 @@ document.getElementById('foto').addEventListener('change', function() {
     </p>
 
     <div class="links">
+        <a href="contato.html">Contato</a>
         <a href="/trabalho_denis/logout">Sair</a>
     </div>
 
