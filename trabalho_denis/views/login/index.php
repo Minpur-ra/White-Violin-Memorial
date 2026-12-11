@@ -90,8 +90,6 @@
        Algumas histórias merecem ser lembradas para sempre.
     </p>
 
-    <div class="links">
-    </div>
 
 </footer>
 </html>

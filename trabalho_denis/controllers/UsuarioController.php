@@ -41,7 +41,7 @@ class UsuarioController
                 try {
                     $this->model->salvar($nome, $email, $hash, $ativo);
                     $_SESSION['sucesso'] = "Conta criada com sucesso!";
-                    header('Location: /trabalho_denis/inicio.html');
+                    header('Location: /trabalho_denis/login');
                     exit();
                 } catch (PDOException $e) {
                     if ($e->getCode() == 23000) {
